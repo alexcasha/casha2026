@@ -5,15 +5,6 @@
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <title>Casha | Privacy Notice</title>
         <meta name="description" content="Learn how Casha collects, uses, and protects your personal information. Read our Privacy Notice and understand your rights regarding your data.">
-
-        <link rel="preload" href="../fonts/montserrat-alternates-v18-latin-700.woff2" as="font" type="font/woff2" crossorigin>
-         <link rel="preload" href="../fonts/quicksand-v37-latin-regular.woff2" as="font" type="font/woff2" crossorigin>
-
-        <link rel="icon" href="../assets/favicon.ico">
-        <link rel="stylesheet" href="../css/main.css">
-        <link rel="stylesheet" href="../css/legal.css">
-        <link rel="stylesheet" href="../css/components.css">
-
         <link rel="canonical" href="https://cashamx.netlify.app/pages/privacy-notice.html">
         <link rel="alternate" hreflang="en" href="https://cashamx.netlify.app/pages/privacy-notice.html">
         <link rel="alternate" hreflang="es" href="https://cashamx.netlify.app/es/pages/aviso-privacidad.html">
@@ -25,6 +16,16 @@
         <meta property="og:description" content="Your privacy matters to us. Learn how we handle your personal information and how you can exercise your privacy rights.">
         <meta property="og:image" content="https://cashamx.netlify.app/assets/preview-social.jpg">
         <meta property="og:site_name" content="Casha">
+       
+        <link rel="preload" href="../fonts/montserrat-alternates-v18-latin-700.woff2" as="font" type="font/woff2" crossorigin>
+        <link rel="preload" href="../fonts/quicksand-v37-latin-regular.woff2" as="font" type="font/woff2" crossorigin>
+
+        <link rel="icon" href="../assets/favicon.ico">
+        <link rel="stylesheet" href="../css/main.css">
+        <link rel="stylesheet" href="../css/legal.css">
+        <link rel="stylesheet" href="../css/components.css">
+
+        <script src="../js/navbar.js" defer></script>
 
     </head>
     <body>
@@ -108,85 +109,89 @@
             </div>
         </header>
 
-        <main id="main-content" tabindex="-1">
-            <section id="casha_privacynotice" class="casha_privacynotice">
-                <div class="casha_container_banner casha_privacynotice_title">
+        <main id="main-content" class="casha_legal_page" tabindex="-1">
+            <section class="casha_legal_banner">
+                <div class="casha_container casha_container_banner casha_privacynotice_title">
                      <h1 class="casha_title">
                         Privacy Notice
                     </h1>
-                    <img src="../assets/casha-legal.webp" alt="Cashita holding a shield as a symbol of security and personal data protection.">
+                    <img src="../assets/casha-legal.webp" alt="Cashita holding a shield as a symbol of security and personal data protection." fetchpriority="high" decoding="async">
                 </div>
+            </section>
                
-                <div class="casha_privacynotice_content">
-                    <h2>PART 1: PRIVACY NOTICE </h2>
-                    <ol>
-                        <li>Identity and Address of the Data Controller
-                            <p>Casha (hereinafter referred to as <strong>"Casha"</strong>), located at <strong>Mexico City, Mexico</strong> , is responsible for the processing, use, and protection of your personal data, in compliance with applicable data protection laws and international standards.</p>
-                        </li>   
-                         <li>Personal Data We Collect
-                            <p>At <strong>Casha</strong>, we do not automatically collect databases or use mass data-harvesting forms on our website. Initial contact is made directly through links redirecting to <strong>WhatsApp</strong>. To respond to your inquiries, formalize our business relationship, and deliver our services, we collect only the following information:</p>
+            <section class="casha_legal_body">
+                <div class="casha_container">
+                    <div class="casha_privacynotice_content">
+                        <h2>PART 1: PRIVACY NOTICE </h2>
+                        <ol>
+                            <li>Identity and Address of the Data Controller
+                                <p>Casha (hereinafter referred to as <strong>"Casha"</strong>), located at <strong>Mexico City, Mexico</strong> , is responsible for the processing, use, and protection of your personal data, in compliance with applicable data protection laws and international standards.</p>
+                            </li>   
+                            <li>Personal Data We Collect
+                                <p>At <strong>Casha</strong>, we do not automatically collect databases or use mass data-harvesting forms on our website. Initial contact is made directly through links redirecting to <strong>WhatsApp</strong>. To respond to your inquiries, formalize our business relationship, and deliver our services, we collect only the following information:</p>
 
-                            <ul>
-                                <li>
-                                    Identification and contact details
-                                    <p>Full name, email address, phone number <strong>(WhatsApp)</strong>, and public profile details associated with said platform.</p>
-                                </li>
-                                <li>
-                                    Project details
-                                    <p>General information regarding the project or service you wish to develop with us.</p>
-                                </li>
-                                <li>
-                                    Tax and billing details (upon hiring)
-                                    <p>Legal business name, Tax ID (RFC or equivalent), tax address, tax regime, tax status certificates, and payment or wire transfer receipts.</p>
-                                </li>
-                                <li>
-                                    Technical access and credentials (during project execution)
-                                    <p>API keys, server access, domains, repositories, admin panels, or databases strictly required to execute the contracted service. </p>
-                                </li>
-                            </ul>
+                                <ul>
+                                    <li>
+                                        Identification and contact details
+                                        <p>Full name, email address, phone number <strong>(WhatsApp)</strong>, and public profile details associated with said platform.</p>
+                                    </li>
+                                    <li>
+                                        Project details
+                                        <p>General information regarding the project or service you wish to develop with us.</p>
+                                    </li>
+                                    <li>
+                                        Tax and billing details (upon hiring)
+                                        <p>Legal business name, Tax ID (RFC or equivalent), tax address, tax regime, tax status certificates, and payment or wire transfer receipts.</p>
+                                    </li>
+                                    <li>
+                                        Technical access and credentials (during project execution)
+                                        <p>API keys, server access, domains, repositories, admin panels, or databases strictly required to execute the contracted service. </p>
+                                    </li>
+                                </ul>
 
-                            <p class="small">
-                                 <strong>Note on Confidential Information: </strong> Any operational, technical, or strategic information, or third-party databases shared after proposal acceptance, will additionally be governed by the Non-Disclosure and Confidentiality clause within our Service Agreement.
-                            </p>
-                        </li>  
-                        <li>Purpose of Data Processing
-                            <p>The personal data we collect will be used for the following primary purposes necessary to provide the requested services:</p>
+                                <p class="small">
+                                    <strong>Note on Confidential Information: </strong> Any operational, technical, or strategic information, or third-party databases shared after proposal acceptance, will additionally be governed by the Non-Disclosure and Confidentiality clause within our Service Agreement.
+                                </p>
+                            </li>  
+                            <li>Purpose of Data Processing
+                                <p>The personal data we collect will be used for the following primary purposes necessary to provide the requested services:</p>
 
-                            <ul>
-                                <li>Responding to your inquiries, quote requests, and communications via WhatsApp or email.</li>
-                                <li>Evaluating the technical feasibility and scope of the project you wish to develop.</li>
-                                <li>Drafting commercial proposals and service agreements.</li>
-                                <li>Issuing invoices, processing payments, and complying with tax and accounting obligations.</li>
-                                <li>Configuring, developing, integrating, or maintaining the client’s technological systems and platforms using the technical credentials provided.</li>
-                            </ul>
-                        </li>   
-                        <li>Platforms, Data Storage, and Transfers
-                            <p>For communication and operational management, we rely on third-party technological infrastructure adhering to strict international security and encryption standards:</p>
+                                <ul>
+                                    <li>Responding to your inquiries, quote requests, and communications via WhatsApp or email.</li>
+                                    <li>Evaluating the technical feasibility and scope of the project you wish to develop.</li>
+                                    <li>Drafting commercial proposals and service agreements.</li>
+                                    <li>Issuing invoices, processing payments, and complying with tax and accounting obligations.</li>
+                                    <li>Configuring, developing, integrating, or maintaining the client’s technological systems and platforms using the technical credentials provided.</li>
+                                </ul>
+                            </li>   
+                            <li>Platforms, Data Storage, and Transfers
+                                <p>For communication and operational management, we rely on third-party technological infrastructure adhering to strict international security and encryption standards:</p>
 
-                            <ul>
-                                <li>Communication channels
-                                    <p>Initial contact and ongoing communication take place via <strong>WhatsApp</strong> (Meta Platforms, Inc.), subject to the platform’s end-to-end encryption and privacy policies.</p>
-                                </li>
-                                <li>Cloud storage
-                                    <p>All documents, quotes, contracts, and operational records are stored and managed within Google’s cloud infrastructure <strong>(Google Workspace)</strong>.</p>
-                                </li>
-                            </ul>
-                            <p>Casha <strong>does not sell, rent, or share</strong> your personal data with third parties for marketing or commercial purposes. Your data may only be transferred when strictly required to comply with legal or tax obligations before competent authorities.</p>
-                        </li> 
-                        <li>Use of Cookies and Tracking Technologies
-                            <p>Our website may use cookies, web beacons, or basic analytics tools (such as <strong>Google Analytics</strong> or <strong>hosting server metrics</strong> ) solely to measure traffic, site performance, and improve browsing experience. These tools collect statistical and technical data (such as anonymized IP addresses, browser type, or device) without personally identifying you. You may disable cookies at any time through your web browser settings.</p>
-                        </li>    
-                        <li>Your Privacy Rights (ARCO / Access, Rectification, Cancellation, and Opposition)
-                            <p>You have the right to know what personal data we hold about you, how we use it, and the conditions of its use (Access); request the correction of your information if it is inaccurate or incomplete (Rectification); request its deletion from our records when you consider it is not being used properly (Cancellation); and object to the use of your personal data for specific purposes (Opposition).</p>
-                            <p>To exercise any of these rights, please send a request to: <a href="mailto:contacto.casha@gmail.com">contacto.casha@gmail.com</a>, including your full name, contact information, and a clear description of your request.</p>
-                        </li>    
-                        <li>Changes to this Privacy Notice
-                            <p>This Privacy Notice may undergo modifications resulting from new legal requirements or updates to our service offerings. Any updates will be published on our official website at
-                                <a href="https://cashamx.netlify.app/pages/privacy-notice.html">https://cashamx.netlify.app/pages/privacy-notice/</a>.
-                            </p>
-                            <p class="small">Last updated: November 2026.</p>
-                        </li>    
-                    </ol>
+                                <ul>
+                                    <li>Communication channels
+                                        <p>Initial contact and ongoing communication take place via <strong>WhatsApp</strong> (Meta Platforms, Inc.), subject to the platform’s end-to-end encryption and privacy policies.</p>
+                                    </li>
+                                    <li>Cloud storage
+                                        <p>All documents, quotes, contracts, and operational records are stored and managed within Google’s cloud infrastructure <strong>(Google Workspace)</strong>.</p>
+                                    </li>
+                                </ul>
+                                <p>Casha <strong>does not sell, rent, or share</strong> your personal data with third parties for marketing or commercial purposes. Your data may only be transferred when strictly required to comply with legal or tax obligations before competent authorities.</p>
+                            </li> 
+                            <li>Use of Cookies and Tracking Technologies
+                                <p>Our website may use cookies, web beacons, or basic analytics tools (such as <strong>Google Analytics</strong> or <strong>hosting server metrics</strong> ) solely to measure traffic, site performance, and improve browsing experience. These tools collect statistical and technical data (such as anonymized IP addresses, browser type, or device) without personally identifying you. You may disable cookies at any time through your web browser settings.</p>
+                            </li>    
+                            <li>Your Privacy Rights (ARCO / Access, Rectification, Cancellation, and Opposition)
+                                <p>You have the right to know what personal data we hold about you, how we use it, and the conditions of its use (Access); request the correction of your information if it is inaccurate or incomplete (Rectification); request its deletion from our records when you consider it is not being used properly (Cancellation); and object to the use of your personal data for specific purposes (Opposition).</p>
+                                <p>To exercise any of these rights, please send a request to: <a href="mailto:contacto.casha@gmail.com">contacto.casha@gmail.com</a>, including your full name, contact information, and a clear description of your request.</p>
+                            </li>    
+                            <li>Changes to this Privacy Notice
+                                <p>This Privacy Notice may undergo modifications resulting from new legal requirements or updates to our service offerings. Any updates will be published on our official website at
+                                    <a href="https://cashamx.netlify.app/pages/privacy-notice.html">https://cashamx.netlify.app/pages/privacy-notice/</a>.
+                                </p>
+                            </li>    
+                        </ol>
+                        <p class="small">Last updated: November 2026.</p>
+                    </div>
                 </div>
             </section>
         </main>
@@ -227,7 +232,7 @@
                     </div>
                     <div class="casha_footer_logo">
                         <a href="../index.html">
-                            <img src="../assets/casha_brand_monograma.webp" alt="Casha brand monogram" class="casha_icon">
+                            <img src="../assets/casha_brand_monograma.webp" alt="Casha brand monogram" class="casha_icon" loading="lazy" decoding="async">
                         </a>
                         <p>
                             <strong>© 2026 casha</strong>

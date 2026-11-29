@@ -1,10 +1,14 @@
+.casha_legal_banner {
+    width: 100%;
+    background-color: var(--dark-color);
+}
+
 .casha_privacynotice_title {
     display: flex;
     flex-direction: row;
     align-items: center;
     justify-content: center;
     gap: 2rem;
-    background-color: var(--dark-color);
     
     h1 {
         color: var(--light-color);
@@ -17,19 +21,17 @@
     }
 }
 
-.casha_privacynotice {
-    background-color: var(--inactive-color);
+.casha_legal_body {
     width: 100%;
+    background-color: var(--inactive-color);
 }
 
 .casha_privacynotice_content {
     display: block;
-    align-items:flex-start;
-    justify-content: flex-start;
-    max-width: 800px;
+    max-width: 800px; 
     width: 100%;
-    margin: 0 auto;
-    padding: 3rem 2rem;
+    margin-inline: auto;
+    padding-block: 3.5rem; 
     box-sizing: border-box;
     text-align: left;
     
@@ -83,13 +85,20 @@
     word-break: break-word;
 }
 
+.casha_privacynotice_content .small {
+    margin-top: 2rem;
+    margin-bottom: 0;
+    font-size: var(--small-font-size);
+    opacity: 0.8;
+}
+
 /* RESPONSIVE LEGAL */
 @media (max-width: 550px) {
     .casha_privacynotice_title {
         flex-direction: column;
         text-align: center;
         gap: 1.5rem;
-        padding: 2rem 1rem;
+        padding-block: 2rem;
     }
 
     .casha_privacynotice_title img {
@@ -97,6 +106,6 @@
     }
 
     .casha_privacynotice_content {
-        padding: 2rem 1.25rem; 
+        padding-block: 2.5rem;
     }
-}   
+}

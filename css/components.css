@@ -76,9 +76,12 @@
     z-index: 1001;
 }
 
-.casha_navbar_hamburger_menu:focus-within +
-.casha_menu_close_overlay {
+.casha_navbar_hamburger_menu.is-open + .casha_menu_close_overlay {
     display: block;
+}
+
+.casha_navbar_hamburger_menu.is-open .casha_navbar_menu {
+    display: flex;
 }
 
 /* Hamburguer Icon*/
