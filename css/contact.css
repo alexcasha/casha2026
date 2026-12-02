@@ -64,12 +64,8 @@
     }
 
     .casha_tag {
-        width: fit-content;
-        padding: 0.5rem 1.25rem;
-        border-radius: 1.5rem;
         background-color: var(--dark-color);
         color: var(--light-color);
-        font-size: var(--small-font-size);
         margin-top: 0.5rem;
     }
 }
