@@ -701,3 +701,164 @@
         min-height: auto;
     }
 }
+
+/* JOURNEY CONTACT */
+.casha_journey_contact {
+    width: 100%;
+    background-color: var( --dark-color);
+    color: var(--light-color);
+    padding-block: 4rem;
+}
+
+.casha_journey_contact_grid {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    gap: 3rem;
+}
+
+.casha_journey_contact_content {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    width: 55%;   
+    gap: 1.25rem;
+}
+
+.casha_journey_contact_title {
+    width: 100%;
+
+    h2 {
+        color: var(--light-color);
+        text-align: start;
+        margin: 0;
+    }
+}
+
+.casha_journey_contact_text {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    width: 100%;
+
+    p {
+        text-align: start;
+        margin: 0;
+    }
+}
+
+.casha_journey_contact_cta {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    margin-top: 0.75rem;
+    width: 100%;
+    
+    .casha_cta {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 0.75rem;
+        width: fit-content;
+        min-width: 240px;
+    }
+}
+
+.casha_journey_contact_rrss {
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-start;
+    align-items: center;
+    padding-top: 0.75rem;
+    width: 100%;
+    gap: 1.75rem;
+
+    .casha_icon {
+        width: 28px;
+        height: 28px;
+        stroke: var(--light-color);
+        stroke-width: 1.8;
+        transition: stroke 0.25s ease, transform 0.25s ease;
+    }
+    
+    .casha_icon:hover {
+        stroke: var(--secondary-color);
+        transform: translateY(-2px);
+    }
+}
+
+.casha_journey_contact_illustration {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 45%;
+
+    img {
+        max-width: 100%;
+        height: auto;
+        object-fit: contain;
+    }        
+}
+
+/* --------- RESPONSIVE Contact ---------  */
+@media (max-width: 1024px) { 
+    .casha_journey_contact {
+        padding-block: 3rem;
+    }
+
+    .casha_journey_contact_grid {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        gap: 2.5rem;
+    }
+
+    .casha_journey_contact_content {
+        justify-content: center;
+        align-items: center;
+        width: 100%;
+    }
+
+    .casha_journey_contact_title h2 {
+        text-align: center;
+    }
+
+    .casha_journey_contact_text {
+        justify-items: center;
+        align-items: center;
+        text-align: center;
+
+        p {
+            text-align: center;
+        }
+}
+
+    .casha_journey_contact_cta {
+        justify-content: center;
+
+        .casha_cta {
+            width: 100%;
+            max-width: 320px;
+        }
+    }
+
+    .casha_journey_contact_rrss {
+        justify-content: center;
+    }
+
+    .casha_journey_contact_illustration {
+        width: 100%;
+        max-width: 320px;
+    }
+}
+
+@media (max-width: 320px) {
+    .casha_journey_contact_cta {
+        a {
+            font-size: var(--small-font-size);
+        }
+    }
+}
