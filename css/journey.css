@@ -407,3 +407,192 @@
         max-width: 115px;
     }
 }
+
+/* MILESTONE TIMELINE */
+.casha_journey_timeline {
+    width: 100%;
+    padding-block: 4rem;
+    background-color: var(--light-color);
+    color: var(--dark-color);
+    box-sizing: border-box;
+}
+
+.casha_journey_timeline_header {
+    text-align: center;
+    max-width: 55ch;
+    margin: 0 auto 3.5rem;
+
+    .casha_title {
+        margin: 0 0 0.5rem 0;
+    }
+
+    p {
+        margin: 0;
+        color: var(--primary-color);
+    }
+}
+
+.casha_journey_timeline_horizontal {
+    position: relative;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: 1fr 1fr;
+    column-gap: 1.5rem;
+    row-gap: 3rem;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.casha_journey_timeline_horizontal::before {
+    content: "";
+    position: absolute;
+    top: 50%;
+    left: 0;
+    right: 0;
+    transform: translateY(-50%);
+    height: 3px;
+    background-color: var(--light-accent-color);
+    border-radius: 2px;
+}
+
+.casha_journey_timeline_step {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.casha_journey_timeline_step:nth-child(1) { grid-column: 1; grid-row: 1; }
+.casha_journey_timeline_step:nth-child(2) { grid-column: 2; grid-row: 2; }
+.casha_journey_timeline_step:nth-child(3) { grid-column: 3; grid-row: 1; }
+
+.casha_journey_timeline_step::after {
+    content: "";
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 16px;
+    height: 16px;
+    border-radius: 50%;
+    background-color: var(--primary-color);
+    border: 4px solid var(--light-color);
+    box-shadow: 0 0 0 2px var(--primary-color);
+    z-index: 2;
+}
+
+.casha_journey_timeline_step.is-top::after {
+    bottom: calc(-1.5rem - 12px);
+}
+
+.casha_journey_timeline_step.is-bottom::after {
+    top: calc(-1.5rem - 12px);
+}
+
+.casha_journey_timeline_card {
+    background-color: var(--bg-card-colo);
+    border-radius: 0.85rem;
+    padding: 1.25rem 1.5rem;
+    box-shadow: var(--shadow-box);
+    border: 1px solid var(--inactive-color);
+    text-align: left;
+    transition: transform 0.2s ease;
+
+    h3 {
+        margin: 0 0 0.4rem 0;
+        font-size: var(--h3-font-size);
+        color: var(--dark-color);
+
+        span {
+            color: var(--secondary-color);
+        }
+    }
+
+    p {
+        margin: 0;
+        font-size: var(--small-font-size);
+        line-height: var(--small-line-height);
+        color: var(--dark-color);
+    }
+}
+
+.casha_journey_timeline_card:hover {
+    transform: translateY(-3px);
+}
+
+.casha_journey_timeline_year {
+    display: inline-block;
+    padding: 0.2rem 0.75rem;
+    border-radius: 1rem;
+    background-color: var(--inactive-color);
+    color: var(--primary-color);
+    font-family: var(--header-font);
+    font-size: var(--small-font-size);
+    font-weight: 800;
+    margin-bottom: 0.5rem;
+}
+
+.casha_journey_timeline_step.is-highlight::after {
+    background-color: var(--accent-color);
+    box-shadow: 0 0 0 2px var(--accent-dark-color);
+}
+
+.casha_journey_timeline_step.is-highlight .casha_journey_timeline_card {
+    background-color: var(--primary-color);
+    border-color: var(--primary-color);
+}
+
+.casha_journey_timeline_step.is-highlight .casha_journey_timeline_year {
+    background-color: var(--accent-color);
+    color: var(--dark-color);
+}
+
+.casha_journey_timeline_step.is-highlight h3,
+.casha_journey_timeline_step.is-highlight p {
+    color: var(--light-color);
+}
+
+.casha_journey_timeline_step.is-highlight h3 span {
+    color: var(--accent-color);
+}
+
+/* --------- RESPONSIVE TIMELINE (Móvil / Tablet) --------- */
+@media (max-width: 850px) {
+    .casha_journey_timeline {
+        padding-block: 3rem;
+    }
+
+    .casha_journey_timeline_horizontal {
+        display: flex;
+        flex-direction: column;
+        gap: 1.5rem;
+        padding-left: 2.25rem;
+    }
+
+    /* La línea pasa a ser vertical a la izquierda */
+    .casha_journey_timeline_horizontal::before {
+        top: 0;
+        bottom: 0;
+        left: 10px;
+        right: auto;
+        transform: none;
+        width: 3px;
+        height: 100%;
+    }
+
+    .casha_journey_timeline_step:nth-child(1),
+    .casha_journey_timeline_step:nth-child(2),
+    .casha_journey_timeline_step:nth-child(3) {
+        grid-column: auto;
+        grid-row: auto;
+    }
+
+    .casha_journey_timeline_step::after,
+    .casha_journey_timeline_step.is-top::after,
+    .casha_journey_timeline_step.is-bottom::after {
+        left: -2.25rem;
+        top: 1.5rem;
+        bottom: auto;
+        transform: translateX(0);
+    }
+}
