@@ -245,6 +245,24 @@
     user-select: none; 
 }
 
+.casha_navbar_menu_items.is-disabled {
+    color: var(--bg-card-color);
+    opacity: 0.65;
+    cursor: not-allowed;
+    pointer-events: none; 
+    gap: 0.5rem;
+}
+
+.casha_soon_badge {
+    font-size: 0.6875rem; /* ~11px */
+    font-weight: 700;
+    text-transform: uppercase;
+    padding: 0.15rem 0.5rem;
+    border-radius: 0.75rem;
+    background-color: var(--inactive-color);
+    color: var(--primary-color);
+}
+
 /* -------- NAVBAR Accessibility  keyboard navigation -------- */
 .casha_navbar_hamburger:focus:not(:focus-visible),
 .casha_menu_close_overlay:focus:not(:focus-visible),
