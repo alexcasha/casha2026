@@ -236,3 +236,174 @@
         padding-left: 0;
     }
 }
+
+/* TOOL TAB */
+.casha_journey_tool {
+    width: 100%;
+    padding-block: 4rem;
+    background-color: var(--light-accent-color);
+    color: var(--dark-color);
+    box-sizing: border-box;
+}
+
+.casha_journey_tool_header {
+    text-align: center;
+    margin-bottom: 2.5rem;
+}
+
+.casha_journey_tool_header .casha_title {
+    margin: 0;
+}
+
+/* TAB GRID */
+.casha_journey_tool_tab {
+    display: grid;
+    grid-template-columns: 240px 1fr;
+    gap: 2rem;
+    align-items: stretch;
+    background-color: var(--light-color);
+    border-radius: 1rem;
+    padding: 2rem;
+    box-shadow: var(--shadow-box);
+}
+
+.casha_tab_radio {
+    position: absolute;
+    opacity: 0;
+    pointer-events: none;
+}
+
+.casha_tool_menu {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    border-right: 1px solid var(--inactive-color);
+    padding-right: 1.5rem;
+}
+
+.casha_tool_btn {
+    display: flex;
+    align-items: center;
+    padding: 0.85rem 1.25rem;
+    border-radius: 0.65rem;
+    font-family: var(--header-font);
+    font-size: var(--p-font-size);
+    font-weight: 700;
+    color: var(--primary-color);
+    cursor: pointer;
+    transition: background-color 0.2s ease, color 0.2s ease;
+    user-select: none;
+}
+
+.casha_tool_btn:hover {
+    background-color: var(--inactive-color);
+    color: var(--dark-color);
+}
+
+/* Estado activo del botón izquierdo según el radio seleccionado */
+#tab-ecommerce:checked ~ .casha_tool_menu label[for="tab-ecommerce"],
+#tab-dev:checked ~ .casha_tool_menu label[for="tab-dev"],
+#tab-design:checked ~ .casha_tool_menu label[for="tab-design"],
+#tab-marketing:checked ~ .casha_tool_menu label[for="tab-marketing"],
+#tab-management:checked ~ .casha_tool_menu label[for="tab-management"] {
+    background-color: var(--primary-color);
+    color: var(--light-color);
+}
+
+/* Display Logos */
+.casha_tool_panels {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 260px; 
+}
+
+/* Todos los paneles ocultos por defecto */
+.casha_tool_logos {
+    display: none;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    text-align: center;
+    animation: fadeInTab 0.25s ease;
+}
+
+/* Mostramos únicamente el panel cuyo radio esté marcado */
+#tab-ecommerce:checked ~ .casha_tool_panels .panel-ecommerce,
+#tab-dev:checked ~ .casha_tool_panels .panel-dev,
+#tab-design:checked ~ .casha_tool_panels .panel-design,
+#tab-marketing:checked ~ .casha_tool_panels .panel-marketing,
+#tab-management:checked ~ .casha_tool_panels .panel-management {
+    display: flex;
+}
+
+.casha_tool_panel_title {
+    margin: 0 0 1.75rem 0;
+    color: var(--primary-color);
+}
+
+/* Grid centrado de logos */
+.casha_tool_logos_grid {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 2rem;
+    width: 100%;
+}
+
+.casha_tool_logos_grid img {
+    height: 55px; 
+    width: auto;
+    max-width: 140px;
+    object-fit: contain;
+    transition: transform 0.2s ease;
+}
+
+.casha_tool_logos_grid img:hover {
+    transform: scale(1.08);
+}
+
+@keyframes fadeInTab {
+    from { opacity: 0; transform: translateY(4px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* --------- RESPONSIVE TOOL TAB --------- */
+@media (max-width: 850px) {
+    .casha_journey_tool {
+        padding-block: 3rem;
+    }
+
+    .casha_journey_tool_tab {
+        grid-template-columns: 1fr;
+        padding: 1.5rem;
+        gap: 1.5rem;
+    }
+
+    /* En tablet y móvil el menú pasa arriba en forma de pills envolventes */
+    .casha_tool_menu {
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: center;
+        border-right: none;
+        border-bottom: 1px solid var(--inactive-color);
+        padding-right: 0;
+        padding-bottom: 1.25rem;
+    }
+
+    .casha_tool_btn {
+        padding: 0.6rem 1rem;
+        font-size: var(--small-font-size);
+    }
+
+    .casha_tool_logos_grid {
+        gap: 1.5rem;
+    }
+
+    .casha_tool_logos_grid img {
+        height: 45px;
+        max-width: 115px;
+    }
+}
