@@ -416,6 +416,111 @@
     }
 }
 
+/* HOW I WORK*/
+.casha_home_process {
+    width: 100%;
+    padding-block: 4rem;
+    background-color: var(--secondary-color);
+    color: var(--light-color);
+    box-sizing: border-box;
+}
+
+.casha_home_process_header {
+    text-align: center;
+    max-width: 58ch;
+    margin: 0 auto 3rem;
+
+    .casha_title {
+        color: var(--light-color);
+        margin: 0 0 0.75rem 0;
+    }
+
+    p {
+        margin: 0;
+        color: var(--light-color);
+        opacity: 0.9;
+    }
+}  
+
+/* Grid de 4 tarjetas */
+.casha_home_process_grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1.5rem;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+/* Tarjeta individual */
+.casha_process_card {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    background-color: var(--light-color);
+    color: var(--dark-color);
+    border-radius: 0.85rem;
+    padding: 1.75rem 1.5rem;
+    box-shadow: var(--shadow-box);
+    text-align: left;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+
+    h3 {
+        display: flex;
+        align-items: flex-start; 
+        min-height: calc(var(--h3-line-height) * 2em); 
+        margin: 0 0 0.75rem 0;
+        color: var(--primary-color);
+    }
+
+    p {
+        margin: 0;
+        font-size: var(--small-font-size);
+        line-height: var(--p-line-height);
+        color: var(--dark-color);
+    }
+}
+
+.casha_process_card:hover {
+    transform: translateY(-4px);
+}
+
+/* Número destacado (01, 02, 03, 04) */
+.casha_process_number {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0.25rem 0.75rem;
+    border-radius: 0.5rem;
+    background-color: var(--accent-color);
+    color: var(--dark-color);
+    font-family: var(--header-font);
+    font-size: var(--small-font-size);
+    font-weight: 800;
+    margin-bottom: 1rem;
+}
+
+/* --------- RESPONSIVE PROCESS --------- */
+@media (max-width: 1024px) {
+    .casha_home_process_grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .casha_home_process {
+        padding-block: 3rem;
+    }
+
+    .casha_home_process_grid {
+        grid-template-columns: 1fr;
+    }
+
+    .casha_process_card h3 {
+        min-height: auto;
+    }
+}
+
 /* Contact */
 .casha_contact {
     width: 100%;
